@@ -1,1 +1,1 @@
-Welcome to the kecb wiki!
+[[Project Outline|Outline]]
