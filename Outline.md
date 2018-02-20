@@ -1,5 +1,5 @@
 ##  Outline of goals:
-An attempt to organize what it is this projects purpose is.
+An attempt to organize what the purpose of this project is.
 
 ### Phase 1 [Script]:
 This is the initial project goal resulting in a `generate_dxf.py` that will create a basic libary.
@@ -37,3 +37,8 @@ This is the initial project goal resulting in a `generate_dxf.py` that will crea
 * Drawing
   * Move standard line styles to Drawing (Project?) class and allow adding custom line styles.
   * Add title block as a class element
+
+### Future:
+* Template for hand drawing symbols.
+* Circuits
+  * Basically a fancy group that will try to lay out multiple symbols in a reasonable manner given a set of constraints.
